@@ -44,7 +44,7 @@ public class ProductService {
         UUID id = UUID.randomUUID();
         Product newProduct = new Product(
                 id,
-                "foo",
+                product.name(),
                 product.description(),
                 product.price(),
                 product.imageUrl(),
