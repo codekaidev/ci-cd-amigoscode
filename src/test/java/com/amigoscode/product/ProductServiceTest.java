@@ -100,11 +100,9 @@ class ProductServiceTest {
     }
 
     @Test
-    @Disabled
+//    @Disabled
     void saveNewProduct() {
-        // given
-        // when
-        // then
+        assert("a").contains("b");
     }
 
     @Test
