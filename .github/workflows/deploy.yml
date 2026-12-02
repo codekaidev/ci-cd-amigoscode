@@ -21,7 +21,7 @@ jobs:
         run: |
           BUILD_NUMBER=$(date +'%d%m%Y%H%M%S')
           echo "BUILD_NUMBER=$BUILD_NUMBER" >> $GITHUB_ENV
-          echho "Generated build number: $BUILD_NUMBER"
+          echo "Generated build number: $BUILD_NUMBER"
       - name: Maven clean verify
         run: mvn -B -ntp clean verify jib:build \
           -Ddocker.image.tag=$BUILD_NUMBER
